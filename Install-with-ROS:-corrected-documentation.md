@@ -43,3 +43,6 @@ After successfully testing the SSH connection you should continue the following 
 ## Build 
 `catkin build`
 
+At this point, the system should give you a notification that some packages are built or installed on the system. Almost done! but still need some final touching.
+
+From now onwards (Add sourcing of your catkin workspace and FLIGHTMARE_PATH environment variable to your .bashrc file:), you can continue following the instructions on the original wiki (https://github.com/uzh-rpg/flightmare/wiki/Install-with-ROS)
